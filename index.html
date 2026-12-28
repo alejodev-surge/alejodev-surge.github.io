@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" class="scroll-smooth">
+<html lang="es" class="scroll-smooth overflow-x-clip">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -49,7 +49,7 @@
     <link rel="stylesheet" href="/assets/css/styles.css" />
   </head>
   <body
-    class="bg-void font-sans text-[18px] leading-relaxed text-zinc-300 antialiased selection:bg-accent/35 selection:text-purple-100"
+    class="overflow-x-clip bg-void font-sans text-[18px] leading-relaxed text-zinc-300 antialiased selection:bg-accent/35 selection:text-purple-100"
   >
     <svg class="sr-only" aria-hidden="true">
       <defs>
@@ -69,16 +69,16 @@
       <div class="ambient-glow ambient-glow--side"></div>
     </div>
 
-    <header class="hero-header sticky top-0 z-20 backdrop-blur-md">
+    <header class="hero-header sticky top-0 z-20 overflow-x-clip backdrop-blur-md">
       <div
-        class="mx-auto flex max-w-4xl items-center justify-between px-6 py-4"
+        class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6"
       >
         <a
           href="#inicio"
-          class="group inline-flex items-center gap-2.5 p-1 transition hover:opacity-95"
+          class="group inline-flex shrink-0 items-center gap-2.5 p-1 transition hover:opacity-95"
         >
           <svg
-            class="h-8 w-auto"
+            class="h-9 w-auto"
             viewBox="0 0 120 90"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
@@ -105,41 +105,41 @@
             Alejo<span class="text-accent">Dev</span>
           </span>
         </a>
-        <nav class="flex items-center gap-6 text-[15px] text-zinc-300">
+        <nav class="flex flex-wrap items-center gap-4 text-[15px] text-zinc-300 sm:gap-6">
           <a
             href="#stack"
-            class="inline-flex items-center gap-1.5 transition hover:text-accent-soft"
+            class="inline-flex items-center gap-1.5 whitespace-nowrap transition hover:text-accent-soft"
           >
-            <span class="mdi mdi-layers-outline text-base"></span>
+            <span class="mdi mdi-layers-outline text-lg"></span>
             Stack
           </a>
           <a
             href="#proyectos"
-            class="inline-flex items-center gap-1.5 transition hover:text-accent-soft"
+            class="inline-flex items-center gap-1.5 whitespace-nowrap transition hover:text-accent-soft"
           >
-            <span class="mdi mdi-folder-wrench-outline text-base"></span>
+            <span class="mdi mdi-folder-wrench-outline text-lg"></span>
             Enfoque
           </a>
           <a
             href="#contacto"
-            class="inline-flex items-center gap-1.5 transition hover:text-accent-soft"
+            class="inline-flex items-center gap-1.5 whitespace-nowrap transition hover:text-accent-soft"
           >
-            <span class="mdi mdi-email-outline text-base"></span>
+            <span class="mdi mdi-email-outline text-lg"></span>
             Contacto
           </a>
         </nav>
       </div>
     </header>
 
-    <main id="inicio" class="mx-auto max-w-4xl px-6">
+    <main id="inicio" class="overflow-x-clip">
       <section
-        class="hero-stage relative left-1/2 w-screen -translate-x-1/2 overflow-hidden border-b border-line/70 py-24 text-center md:py-32"
+        class="hero-stage relative overflow-hidden border-b border-line/70 py-24 text-center md:py-32"
       >
         <div class="mx-auto flex max-w-4xl flex-col items-center px-6">
           <div
             class="mb-6 inline-flex items-center gap-2 rounded-full border border-purple-900/50 bg-purple-950/25 px-3.5 py-1 font-mono text-[13px] font-medium text-accent-soft"
           >
-            <span class="mdi mdi-flash-outline text-sm text-touch"></span>
+            <span class="mdi mdi-flash-outline text-base text-touch"></span>
             Desarrollo Web &amp; QA
           </div>
 
@@ -162,211 +162,213 @@
               rel="noopener noreferrer"
               class="inline-flex items-center gap-2 rounded-lg border border-purple-500/40 bg-accent-deep px-5 py-2.5 text-[17px] font-medium text-white shadow-lg shadow-purple-950/50 transition hover:bg-accent hover:text-void"
             >
-              <span class="mdi mdi-github text-lg"></span>
+              <span class="mdi mdi-github text-xl"></span>
               Ver GitHub
             </a>
             <a
               href="mailto:alejodev-surge@protonmail.com"
               class="inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-5 py-2.5 text-[17px] font-medium text-zinc-200 transition hover:border-touch/50 hover:text-touch"
             >
-              <span class="mdi mdi-send-outline text-lg"></span>
+              <span class="mdi mdi-send-outline text-xl"></span>
               Contactar
             </a>
           </div>
         </div>
       </section>
 
-      <section id="stack" class="py-12">
-        <h2 class="mb-6 flex items-center gap-2 text-[26px] font-semibold text-white">
-          <span class="mdi mdi-chip text-accent-soft"></span>
-          Stack y herramientas
-        </h2>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <div class="surface-card rounded-xl border border-line bg-surface p-5">
-            <h3
-              class="mb-3 flex items-center gap-2 text-[17px] font-medium text-accent-soft"
+      <div class="mx-auto max-w-4xl px-6">
+        <section id="stack" class="py-12">
+          <h2 class="mb-6 flex items-center gap-2 text-[26px] font-semibold text-white">
+            <span class="mdi mdi-chip text-[28px] text-accent-soft"></span>
+            Stack y herramientas
+          </h2>
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="surface-card rounded-xl border border-line bg-surface p-5">
+              <h3
+                class="mb-3 flex items-center gap-2 text-[17px] font-medium text-accent-soft"
+              >
+                <span class="mdi mdi-server-network text-xl text-touch"></span>
+                Backend &amp; Frameworks
+              </h3>
+              <div class="flex flex-wrap gap-2 text-[13px] text-zinc-300">
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-language-php text-base text-accent-soft"></span>
+                  PHP
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-laravel text-base text-accent-soft"></span>
+                  Laravel
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-language-python text-base text-accent-soft"></span>
+                  Python
+                </span>
+              </div>
+            </div>
+
+            <div class="surface-card rounded-xl border border-line bg-surface p-5">
+              <h3
+                class="mb-3 flex items-center gap-2 text-[17px] font-medium text-accent-soft"
+              >
+                <span class="mdi mdi-database-cog-outline text-xl text-touch"></span>
+                Frontend &amp; Bases de datos
+              </h3>
+              <div class="flex flex-wrap gap-2 text-[13px] text-zinc-300">
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-language-html5 text-base text-accent-soft"></span>
+                  HTML / CSS
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-tailwind text-base text-accent-soft"></span>
+                  Tailwind
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-bootstrap text-base text-accent-soft"></span>
+                  Bootstrap
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-database text-base text-accent-soft"></span>
+                  MySQL / SQLite
+                </span>
+              </div>
+            </div>
+
+            <div
+              class="surface-card rounded-xl border border-line bg-surface p-5 sm:col-span-2 lg:col-span-1"
             >
-              <span class="mdi mdi-server-network text-base text-touch"></span>
-              Backend &amp; Frameworks
-            </h3>
-            <div class="flex flex-wrap gap-2 text-[13px] text-zinc-300">
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+              <h3
+                class="mb-3 flex items-center gap-2 text-[17px] font-medium text-accent-soft"
               >
-                <span class="mdi mdi-language-php text-sm text-accent-soft"></span>
-                PHP
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-laravel text-sm text-accent-soft"></span>
-                Laravel
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-language-python text-sm text-accent-soft"></span>
-                Python
-              </span>
+                <span class="mdi mdi-docker text-xl text-touch"></span>
+                Entorno &amp; QA
+              </h3>
+              <div class="flex flex-wrap gap-2 text-[13px] text-zinc-300">
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-linux text-base text-accent-soft"></span>
+                  Linux
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-docker text-base text-accent-soft"></span>
+                  Docker
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-git text-base text-accent-soft"></span>
+                  Git
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                >
+                  <span class="mdi mdi-bug-check-outline text-base text-accent-soft"></span>
+                  QA / Trello
+                </span>
+              </div>
             </div>
           </div>
+        </section>
 
-          <div class="surface-card rounded-xl border border-line bg-surface p-5">
-            <h3
-              class="mb-3 flex items-center gap-2 text-[17px] font-medium text-accent-soft"
+        <section id="proyectos" class="border-t border-line py-12">
+          <h2 class="mb-6 flex items-center gap-2 text-[26px] font-semibold text-white">
+            <span class="mdi mdi-rocket-launch-outline text-[28px] text-accent-soft"></span>
+            Enfoque y experiencia práctica
+          </h2>
+          <div class="grid gap-4 md:grid-cols-3">
+            <article
+              class="surface-card rounded-xl border border-line bg-surface p-5 transition hover:border-purple-700/70"
             >
-              <span class="mdi mdi-database-cog-outline text-base text-touch"></span>
-              Frontend &amp; Bases de datos
-            </h3>
-            <div class="flex flex-wrap gap-2 text-[13px] text-zinc-300">
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-language-html5 text-sm text-accent-soft"></span>
-                HTML / CSS
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-tailwind text-sm text-accent-soft"></span>
-                Tailwind
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-bootstrap text-sm text-accent-soft"></span>
-                Bootstrap
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-database text-sm text-accent-soft"></span>
-                MySQL / SQLite
-              </span>
-            </div>
-          </div>
+              <h3 class="flex items-center gap-2 text-[17px] font-medium text-white">
+                <span class="mdi mdi-laravel text-xl text-touch"></span>
+                Apps con Laravel + Docker
+              </h3>
+              <p class="mt-2 text-[17px] leading-relaxed text-zinc-400">
+                Desarrollo de módulos CRUD, catálogos y sistemas de mantenimiento
+                de equipos bajo entornos reproducibles con contenedores.
+              </p>
+            </article>
 
+            <article
+              class="surface-card rounded-xl border border-line bg-surface p-5 transition hover:border-purple-700/70"
+            >
+              <h3 class="flex items-center gap-2 text-[17px] font-medium text-white">
+                <span class="mdi mdi-language-python text-xl text-touch"></span>
+                Automatización con Python
+              </h3>
+              <p class="mt-2 text-[17px] leading-relaxed text-zinc-400">
+                Scripts y lógica de backend para optimizar tareas repetitivas y
+                apoyar flujos de trabajo técnicos.
+              </p>
+            </article>
+
+            <article
+              class="surface-card rounded-xl border border-line bg-surface p-5 transition hover:border-purple-700/70"
+            >
+              <h3 class="flex items-center gap-2 text-[17px] font-medium text-white">
+                <span class="mdi mdi-file-check-outline text-xl text-touch"></span>
+                QA y documentación
+              </h3>
+              <p class="mt-2 text-[17px] leading-relaxed text-zinc-400">
+                Pruebas funcionales, reporte estructurado de incidencias y
+                organización de documentación técnica clara.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="contacto" class="border-t border-line py-12">
           <div
-            class="surface-card rounded-xl border border-line bg-surface p-5 sm:col-span-2 lg:col-span-1"
+            class="contact-panel rounded-2xl border border-purple-900/35 p-8 text-center"
           >
-            <h3
-              class="mb-3 flex items-center gap-2 text-[17px] font-medium text-accent-soft"
+            <h2 class="text-[26px] font-semibold text-white">Contacto</h2>
+            <p class="mt-2 text-[17px] text-zinc-400">
+              ¿Tienes un proyecto en mente o quieres revisar mi código? Escríbeme
+              o visita mis repositorios.
+            </p>
+            <div
+              class="mt-6 flex flex-wrap items-center justify-center gap-4 text-[17px]"
             >
-              <span class="mdi mdi-docker text-base text-touch"></span>
-              Entorno &amp; QA
-            </h3>
-            <div class="flex flex-wrap gap-2 text-[13px] text-zinc-300">
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+              <a
+                href="https://github.com/alejodev-surge"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-accent-soft underline underline-offset-4 transition hover:text-touch"
               >
-                <span class="mdi mdi-linux text-sm text-accent-soft"></span>
-                Linux
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
+                <span class="mdi mdi-github text-lg"></span>
+                github.com/alejodev-surge
+              </a>
+              <span class="text-zinc-700">•</span>
+              <a
+                href="mailto:alejodev-surge@protonmail.com"
+                class="inline-flex items-center gap-1.5 text-touch/90 underline underline-offset-4 transition hover:text-accent-soft"
               >
-                <span class="mdi mdi-docker text-sm text-accent-soft"></span>
-                Docker
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-git text-sm text-accent-soft"></span>
-                Git
-              </span>
-              <span
-                class="inline-flex items-center gap-1 rounded-md border border-purple-900/50 bg-void px-2.5 py-1 font-mono"
-              >
-                <span class="mdi mdi-bug-check-outline text-sm text-accent-soft"></span>
-                QA / Trello
-              </span>
+                <span class="mdi mdi-email-fast-outline text-lg"></span>
+                alejodev-surge@protonmail.com
+              </a>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section id="proyectos" class="border-t border-line py-12">
-        <h2 class="mb-6 flex items-center gap-2 text-[26px] font-semibold text-white">
-          <span class="mdi mdi-rocket-launch-outline text-accent-soft"></span>
-          Enfoque y experiencia práctica
-        </h2>
-        <div class="grid gap-4 md:grid-cols-3">
-          <article
-            class="surface-card rounded-xl border border-line bg-surface p-5 transition hover:border-purple-700/70"
-          >
-            <h3 class="flex items-center gap-2 text-[17px] font-medium text-white">
-              <span class="mdi mdi-laravel text-lg text-touch"></span>
-              Apps con Laravel + Docker
-            </h3>
-            <p class="mt-2 text-[17px] leading-relaxed text-zinc-400">
-              Desarrollo de módulos CRUD, catálogos y sistemas de mantenimiento
-              de equipos bajo entornos reproducibles con contenedores.
-            </p>
-          </article>
-
-          <article
-            class="surface-card rounded-xl border border-line bg-surface p-5 transition hover:border-purple-700/70"
-          >
-            <h3 class="flex items-center gap-2 text-[17px] font-medium text-white">
-              <span class="mdi mdi-language-python text-lg text-touch"></span>
-              Automatización con Python
-            </h3>
-            <p class="mt-2 text-[17px] leading-relaxed text-zinc-400">
-              Scripts y lógica de backend para optimizar tareas repetitivas y
-              apoyar flujos de trabajo técnicos.
-            </p>
-          </article>
-
-          <article
-            class="surface-card rounded-xl border border-line bg-surface p-5 transition hover:border-purple-700/70"
-          >
-            <h3 class="flex items-center gap-2 text-[17px] font-medium text-white">
-              <span class="mdi mdi-file-check-outline text-lg text-touch"></span>
-              QA y documentación
-            </h3>
-            <p class="mt-2 text-[17px] leading-relaxed text-zinc-400">
-              Pruebas funcionales, reporte estructurado de incidencias y
-              organización de documentación técnica clara.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contacto" class="border-t border-line py-12">
-        <div
-          class="contact-panel rounded-2xl border border-purple-900/35 p-8 text-center"
-        >
-          <h2 class="text-[26px] font-semibold text-white">Contacto</h2>
-          <p class="mt-2 text-[17px] text-zinc-400">
-            ¿Tienes un proyecto en mente o quieres revisar mi código? Escríbeme
-            o visita mis repositorios.
-          </p>
-          <div
-            class="mt-6 flex flex-wrap items-center justify-center gap-4 text-[17px]"
-          >
-            <a
-              href="https://github.com/alejodev-surge"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 text-accent-soft underline underline-offset-4 transition hover:text-touch"
-            >
-              <span class="mdi mdi-github text-base"></span>
-              github.com/alejodev-surge
-            </a>
-            <span class="text-zinc-700">•</span>
-            <a
-              href="mailto:alejodev-surge@protonmail.com"
-              class="inline-flex items-center gap-1.5 text-touch/90 underline underline-offset-4 transition hover:text-accent-soft"
-            >
-              <span class="mdi mdi-email-fast-outline text-base"></span>
-              alejodev-surge@protonmail.com
-            </a>
-          </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </main>
 
-    <footer class="site-footer mt-16">
+    <footer class="site-footer mt-16 overflow-x-clip">
       <div class="mx-auto max-w-4xl px-6 py-10">
         <div
           class="flex flex-col items-center justify-between gap-6 sm:flex-row"
@@ -377,7 +379,7 @@
               class="inline-flex items-center gap-2 font-mono text-[15px] font-semibold tracking-wide text-zinc-200 transition hover:text-accent-soft"
             >
               <svg
-                class="h-5 w-auto"
+                class="h-6 w-auto"
                 viewBox="0 0 120 90"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
@@ -408,37 +410,37 @@
           </div>
 
           <nav
-            class="flex items-center gap-5 text-[15px] text-zinc-400"
+            class="flex flex-wrap items-center justify-center gap-5 text-[15px] text-zinc-400"
             aria-label="Enlaces del pie de página"
           >
             <a
               href="#stack"
-              class="inline-flex items-center gap-1 transition hover:text-zinc-200"
+              class="inline-flex items-center gap-1.5 transition hover:text-zinc-200"
             >
-              <span class="mdi mdi-layers-outline text-sm"></span>
+              <span class="mdi mdi-layers-outline text-base"></span>
               Stack
             </a>
             <a
               href="#proyectos"
-              class="inline-flex items-center gap-1 transition hover:text-zinc-200"
+              class="inline-flex items-center gap-1.5 transition hover:text-zinc-200"
             >
-              <span class="mdi mdi-folder-wrench-outline text-sm"></span>
+              <span class="mdi mdi-folder-wrench-outline text-base"></span>
               Enfoque
             </a>
             <a
               href="https://github.com/alejodev-surge"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-1 transition hover:text-accent-soft"
+              class="inline-flex items-center gap-1.5 transition hover:text-accent-soft"
             >
-              <span class="mdi mdi-github text-sm"></span>
+              <span class="mdi mdi-github text-base"></span>
               GitHub
             </a>
             <a
               href="mailto:alejodev-surge@protonmail.com"
-              class="inline-flex items-center gap-1 transition hover:text-touch"
+              class="inline-flex items-center gap-1.5 transition hover:text-touch"
             >
-              <span class="mdi mdi-email-outline text-sm"></span>
+              <span class="mdi mdi-email-outline text-base"></span>
               Correo
             </a>
           </nav>
@@ -448,7 +450,7 @@
           class="mt-8 border-t border-line/50 pt-6 text-center text-[15px] text-zinc-500"
         >
           <p class="inline-flex items-center justify-center gap-1.5">
-            <span class="mdi mdi-copyright text-sm text-zinc-400"></span>
+            <span class="mdi mdi-copyright text-base text-zinc-400"></span>
             2027 AlejoDev. Todos los derechos reservados.
           </p>
         </div>
