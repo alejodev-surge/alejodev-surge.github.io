@@ -65,6 +65,29 @@
     bottom center;
 }
 
+.hero-stage {
+  background-color: #07050d;
+  background-image:
+    radial-gradient(
+      ellipse 70% 85% at 18% 35%,
+      rgba(139, 92, 246, 0.24) 0%,
+      rgba(91, 33, 182, 0.12) 45%,
+      transparent 76%
+    ),
+    radial-gradient(
+      ellipse 55% 75% at 86% 65%,
+      rgba(34, 211, 238, 0.14) 0%,
+      rgba(8, 51, 68, 0.08) 48%,
+      transparent 78%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(16, 11, 28, 0.92) 0%,
+      rgba(10, 9, 14, 0.97) 68%,
+      #040406 100%
+    );
+}
+
 .surface-card {
   background-image: linear-gradient(
     180deg,
@@ -88,12 +111,12 @@
 }
 
 .site-footer {
-  background-color: #040406;
+  background-color: #020203;
   background-image: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(139, 92, 246, 0.18) 30%,
-    rgba(34, 211, 238, 0.14) 70%,
+    rgba(139, 92, 246, 0.1) 30%,
+    rgba(34, 211, 238, 0.08) 70%,
     transparent 100%
   );
   background-repeat: no-repeat;
