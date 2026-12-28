@@ -40,6 +40,7 @@
                 DEFAULT: "#22d3ee",
                 dim: "#083344",
               },
+              lighttext: "#171717",
             },
           },
         },
@@ -50,6 +51,19 @@
   <body
     class="bg-void font-sans text-zinc-300 antialiased selection:bg-accent/35 selection:text-purple-100"
   >
+    <svg class="sr-only" aria-hidden="true">
+      <defs>
+        <linearGradient id="cyanGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#22d3ee" />
+          <stop offset="100%" stop-color="#2563eb" />
+        </linearGradient>
+        <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#a855f7" />
+          <stop offset="100%" stop-color="#5b21b6" />
+        </linearGradient>
+      </defs>
+    </svg>
+
     <div class="ambient-backdrop" aria-hidden="true">
       <div class="ambient-glow ambient-glow--top"></div>
       <div class="ambient-glow ambient-glow--side"></div>
@@ -63,13 +77,35 @@
       >
         <a
           href="#inicio"
-          class="inline-flex items-center transition hover:opacity-90"
+          class="group inline-flex items-center gap-2.5 p-1 transition hover:opacity-95"
         >
-          <img
-            src="/assets/logo-horizontal.png"
-            alt="AlejoDev"
+          <svg
             class="h-8 w-auto"
-          />
+            viewBox="0 0 120 90"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-label="Isotipo AlejoDev"
+          >
+            <path
+              d="M26 28L8 45L26 62V52L18 45L26 38V28Z"
+              fill="url(#purpleGrad)"
+            />
+            <path
+              d="M94 28L112 45L94 62V52L102 45L94 38V28Z"
+              fill="url(#purpleGrad)"
+            />
+            <path d="M58 10H70L40 80H28L58 10Z" fill="url(#cyanGrad)" />
+            <path
+              d="M66 22L92 80H78L71 63H49L53 54H67L61 39L66 22Z"
+              stroke="url(#purpleGrad)"
+              stroke-width="4"
+              stroke-linejoin="miter"
+              fill="none"
+            />
+          </svg>
+          <span class="text-base font-bold tracking-tight text-white">
+            Alejo<span class="text-accent">Dev</span>
+          </span>
         </a>
         <nav class="flex items-center gap-6 text-sm text-zinc-400">
           <a
@@ -336,10 +372,33 @@
           <div class="text-center sm:text-left">
             <a
               href="#inicio"
-              class="inline-flex items-center gap-1.5 font-mono text-sm font-semibold tracking-wide text-zinc-200 transition hover:text-accent-soft"
+              class="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-wide text-zinc-200 transition hover:text-accent-soft"
             >
-              <span class="mdi mdi-console text-base text-touch"></span>
-              AlejoDev
+              <svg
+                class="h-5 w-auto"
+                viewBox="0 0 120 90"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M26 28L8 45L26 62V52L18 45L26 38V28Z"
+                  fill="url(#purpleGrad)"
+                />
+                <path
+                  d="M94 28L112 45L94 62V52L102 45L94 38V28Z"
+                  fill="url(#purpleGrad)"
+                />
+                <path d="M58 10H70L40 80H28L58 10Z" fill="url(#cyanGrad)" />
+                <path
+                  d="M66 22L92 80H78L71 63H49L53 54H67L61 39L66 22Z"
+                  stroke="url(#purpleGrad)"
+                  stroke-width="4"
+                  stroke-linejoin="miter"
+                  fill="none"
+                />
+              </svg>
+              Alejo<span class="text-accent">Dev</span>
             </a>
             <p class="mt-1 text-xs text-zinc-500">
               Desarrollo web con Laravel, Python, Linux y Docker.
