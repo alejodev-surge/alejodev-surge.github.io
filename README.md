@@ -1,10 +1,10 @@
-# ialejodev.github.io
+# alejodev-surge.github.io
 
 Página personal y portafolio minimalista alojado en **GitHub Pages**.
 
-- **URL:** [ialejodev.github.io](https://ialejodev.github.io)
-- **Perfil de GitHub:** [github.com/ialejodev](https://github.com/ialejodev)
-- **Contacto:** [ialejodev@proton.me](mailto:ialejodev@proton.me)
+- **URL:** [alejodev-surge.github.io](https://alejodev-surge.github.io)
+- **Perfil de GitHub:** [github.com/alejodev-surge](https://github.com/alejodev-surge)
+- **Contacto:** [alejodev-surge@protonmail.com](mailto:alejodev-surge@proton.me)
 
 ---
 
